@@ -222,7 +222,7 @@ The frontend UI, Kibana, can be accessed from a web browser on the port 30253. B
 Follow the below steps to access Kibana UI and view the logs
 ------------------------------------------------------------
 
-1) To launch the Kibana UI, navigate to http://<vm-ip-address>:30253 in your browser. Refer the below screen shot for the same.
+1) To launch the Kibana UI, navigate to ``http://<vm-ip-address>:30253`` in your browser. Refer the below screen shot for the same.
 
 |image1|
 
@@ -294,4 +294,3 @@ Follow the below steps to access Kibana UI and view the logs
 .. |image12| image:: ../media/search-component-logs.png
 .. |image13| image:: ../media/log-expand.png
 .. |image14| image:: ../media/log-details.png
-

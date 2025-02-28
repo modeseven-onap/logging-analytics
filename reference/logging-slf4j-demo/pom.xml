@@ -19,7 +19,7 @@
       - which spring-boot 1.5.15 brings in spring-expression 4.3.14 goes to 4.3.17 under 1.5.15 1.5.17 ups jackson-databind from 2.8.11.2 - but we will likely need 2.9+ -->
     <springframework.boot.version>1.5.22.RELEASE</springframework.boot.version>
     <spring.version>5.1.2.RELEASE</spring.version>
-    <logback.version>1.2.3</logback.version>
+    <logback.version>1.2.13</logback.version>
   </properties>
 
   <dependencyManagement>

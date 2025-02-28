@@ -2,10 +2,11 @@
 .. _master_index:
 
 Logging Documentation Repository
-----------------------------
+--------------------------------
 .. toctree::
   :maxdepth: 2
 
+  release-notes.rst
   Logging_Enhancements_Project/logging_enhancements_project.rst
   Logging_User_Guide/logging_user_guide.rst
   ONAP_Log_Analytics/onap_log_analytics.rst
