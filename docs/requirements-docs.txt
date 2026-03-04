@@ -5,10 +5,6 @@ docutils
 setuptools
 six
 sphinx_rtd_theme>=1.0.0
-sphinxcontrib-blockdiag
-sphinxcontrib-needs>=0.2.3
-sphinxcontrib-nwdiag
-sphinxcontrib-seqdiag
+sphinxcontrib-mermaid>=1.0.0
 sphinxcontrib-plantuml
-sphinx_bootstrap_theme
 lfdocs-conf
